@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Voyage of the Tiger</title>
+
+  <link rel="stylesheet"
+    href="https://cesium.com/downloads/cesiumjs/releases/1.148.1/Build/Cesium/Widgets/widgets.css">
+  <script src="https://cesium.com/downloads/cesiumjs/releases/1.148.1/Build/Cesium/Cesium.js"></script>
+
+  <style>
+    html, body, #globe {
+      width: 100%;
+      height: 100%;
+      margin: 0;
+    }
+
+    #status {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      right: 60px;
+      padding: 10px 14px;
+      background: #182534;
+      color: white;
+      font: 16px system-ui, sans-serif;
+    }
+  </style>
+</head>
+<body>
+  <div id="globe"></div>
+  <div id="status" role="status">Loading the voyage of the Tiger…</div>
+
+  <script type="module">
+    const voyageFile = "./tiger-voyage.kml";
+    const status = document.getElementById("status");
+
+    try {
+      Cesium.Ion.defaultAccessToken = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub25jZSI6IlQwcEJLZk41bzgzU2dQeDMiLCJqdGkiOiIxMDMwMWE5Ni02NDRmLTRkMDktOWM4NS1kMzFlZDdlNmM0ZDAiLCJpZCI6NTY2MzcyLCJzdWIiOiJzbWNicmlkZTE5ODMiLCJpc3MiOiJodHRwczovL2FwaS5jZXNpdW0uY29tIiwiYXVkIjoidm95YWdlLXRpZ2V0IiwiaWF0IjoxNzk2OTI5NDYyfQ.5DEvP1zpSvtSwXP91nKxILphzOqfFS65sM5OcLsBmvE";
+
+      const viewer = new Cesium.Viewer("globe", {
+        animation: false,
+        timeline: false,
+        geocoder: false
+      });
+
+      const voyage = await Cesium.KmlDataSource.load(voyageFile, {
+        camera: viewer.scene.camera,
+        canvas: viewer.scene.canvas
+      });
+
+      await viewer.dataSources.add(voyage);
+      await viewer.flyTo(voyage);
+      status.hidden = true;
+    } catch (error) {
+      console.error(error);
+      status.textContent =
+        `Could not load the voyage map. Check that ${voyageFile} is beside viewer.html and that the Cesium token is valid.`;
+    }
+  </script>
+</body>
+</html>
