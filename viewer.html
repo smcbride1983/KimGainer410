@@ -49,13 +49,14 @@
         camera: viewer.scene.camera,
         canvas: viewer.scene.canvas
       });
-const bluePin = new Cesium.PinBuilder()
-  .fromColor(Cesium.Color.DEEPSKYBLUE, 40)
+
+const redPin = new Cesium.PinBuilder()
+  .fromColor(Cesium.Color.RED, 40)
   .toDataURL();
 
 for (const entity of voyage.entities.values) {
   if (entity.billboard) {
-    entity.billboard.image = bluePin;
+    entity.billboard.image = redPin;
     entity.billboard.color = Cesium.Color.WHITE;
     entity.billboard.scale = 1;
     entity.billboard.verticalOrigin = Cesium.VerticalOrigin.BOTTOM;
