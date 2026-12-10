@@ -49,7 +49,18 @@
         camera: viewer.scene.camera,
         canvas: viewer.scene.canvas
       });
+const bluePin = new Cesium.PinBuilder()
+  .fromColor(Cesium.Color.DEEPSKYBLUE, 40)
+  .toDataURL();
 
+for (const entity of voyage.entities.values) {
+  if (entity.billboard) {
+    entity.billboard.image = bluePin;
+    entity.billboard.color = Cesium.Color.WHITE;
+    entity.billboard.scale = 1;
+    entity.billboard.verticalOrigin = Cesium.VerticalOrigin.BOTTOM;
+  }
+}
       await viewer.dataSources.add(voyage);
       await viewer.flyTo(voyage);
       status.hidden = true;
