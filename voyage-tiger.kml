@@ -1,0 +1,1486 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ex="http://earth.google.com/kml/ext">
+<Document id="1nzyDywYomJGGC4RM_kkpc-z8ALqa_h0M">
+	<ex:extension>base64;Co4BCoEBCn8KAggBEnkKdwokCiAKAwjQDxoHCNLtZRD_ASEAAAAAAADwPykAAAAAAAAAABgAEg8KCAitgO8HEP8BEKAfGAAaGgoHCP___wcQQBIICK2A7wcQ_wEYoB8gACgAIgkIARIFCP___wcqFwgBEggI____BxD_ARkAAAAAAADwPyAAEgQIARAAGgIIAA</ex:extension>
+	<name>From Connecticut to Alaska 1845-1846</name>
+	<Schema name="__managed_schema" id="__managed_schema">
+		<SimpleField type="string" name="str:77u/TGF0aXR1ZGU=">
+			<displayName>﻿Latitude</displayName>
+		</SimpleField>
+		<SimpleField type="string" name="str:TG9uZ2l0dWRl">
+			<displayName>Longitude</displayName>
+		</SimpleField>
+	</Schema>
+	<gx:CascadingStyle kml:id="__managed_style_0B672229174395F2C2AC_highlight">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=0288d1&amp;id=1899&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ffd18802</color>
+				<width>1.8</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>4cd18802</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0B672229174395F2C2AC">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_0B672229174395F2C2AC_normal">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=0288d1&amp;id=1899&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ffd18802</color>
+				<width>1.2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>4cd18802</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0ABC1EBFED4395F2C2B4_highlight">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0ABC1EBFED4395F2C2B4_normal">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0ABC1EBFED4395F2C2B4">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_0ABC1EBFED4395F2C2B4_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0ABC1EBFED4395F2C2B4_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Folder id="84b6598_0">
+		<name>Data for Map.csv</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_0ABC1EBFED4395F2C2B4</styleUrl>
+		<Placemark id="84b6598_605B8BE47A000001">
+			<name>41.3333</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: 41.3333</div><div><b>Longitude</b>: -71.9</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">41.3333</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-71.9</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-71.90000000000001,41.3333,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000002">
+			<name>8.3833</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: 8.3833</div><div><b>Longitude</b>: -22.5833</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">8.3833</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-22.5833</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-22.5833,8.3833,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000003">
+			<name>8.3833</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: 8.3833</div><div><b>Longitude</b>: -28.5833</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">8.3833</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-28.5833</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-28.5833,8.3833,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000004">
+			<name>6.3833</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: 6.3833</div><div><b>Longitude</b>: -22.3</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">6.3833</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-22.3</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-22.3,6.3833,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000005">
+			<name>5.8</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: 5.8</div><div><b>Longitude</b>: -21.85</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">5.8</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-21.85</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-21.85,5.8,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000006">
+			<name>4.7</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: 4.7</div><div><b>Longitude</b>: -21</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">4.7</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-21</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-21,4.7,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000007">
+			<name>-13</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -13</div><div><b>Longitude</b>: -23.9333</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-13</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-23.9333</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-23.9333,-13,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000008">
+			<name>-1.8</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -1.8</div><div><b>Longitude</b>: -30.0167</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-1.8</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-30.0167</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-30.0167,-1.8,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000009">
+			<name>-6.4833</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -6.4833</div><div><b>Longitude</b>: -31.25</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-6.4833</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-31.25</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-31.25,-6.4833,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A00000A">
+			<name>-8.9167</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -8.9167</div><div><b>Longitude</b>: -32</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-8.9167</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-32</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-32,-8.916700000000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A00000B">
+			<name>-13.3333</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -13.3333</div><div><b>Longitude</b>: -33.15</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-13.3333</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-33.15</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-33.15,-13.3333,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A00000C">
+			<name>-13.3333</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -13.3333</div><div><b>Longitude</b>: -33.3</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-13.3333</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-33.3</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-33.3,-13.3333,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A00000D">
+			<name>-20.1167</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -20.1167</div><div><b>Longitude</b>: -35.3</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-20.1167</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-35.3</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-35.3,-20.1167,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A00000E">
+			<name>-22.2</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -22.2</div><div><b>Longitude</b>: -38</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-22.2</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-38</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-38,-22.2,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A00000F">
+			<name>-24.3</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -24.3</div><div><b>Longitude</b>: -38.05</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-24.3</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-38.05</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-38.05,-24.3,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000010">
+			<name>-30.2</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -30.2</div><div><b>Longitude</b>: -42.3667</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-30.2</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-42.3667</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-42.3667,-30.2,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000011">
+			<name>-30.6333</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -30.6333</div><div><b>Longitude</b>: -43.6</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-30.6333</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-43.6</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-43.6,-30.6333,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000012">
+			<name>-30.7333</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -30.7333</div><div><b>Longitude</b>: -44.05</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-30.7333</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-44.05</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-44.05,-30.7333,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000013">
+			<name>-34.2333</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -34.2333</div><div><b>Longitude</b>: -45.25</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-34.2333</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-45.25</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-45.25,-34.2333,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000014">
+			<name>-34.2833</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -34.2833</div><div><b>Longitude</b>: -46.4667</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-34.2833</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-46.4667</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-46.4667,-34.2833,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000015">
+			<name>-36.0333</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -36.0333</div><div><b>Longitude</b>: -49.4667</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-36.0333</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-49.4667</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-49.4667,-36.0333,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000016">
+			<name>-39.3333</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -39.3333</div><div><b>Longitude</b>: -52.1667</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-39.3333</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-52.1667</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-52.1667,-39.3333,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000017">
+			<name>-41.5</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -41.5</div><div><b>Longitude</b>: -33.6667</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-41.5</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-33.6667</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-33.6667,-41.5,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000018">
+			<name>-42.55</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -42.55</div><div><b>Longitude</b>: -55.6</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-42.55</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-55.6</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-55.6,-42.55,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000019">
+			<name>-43.4333</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -43.4333</div><div><b>Longitude</b>: -53.6</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-43.4333</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-53.6</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-53.60000000000001,-43.4333,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A00001A">
+			<name>-45.25</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -45.25</div><div><b>Longitude</b>: -54.9833</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-45.25</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-54.9833</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-54.98329999999999,-45.25,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A00001B">
+			<name>-46.8833</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -46.8833</div><div><b>Longitude</b>: -56.4333</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-46.8833</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-56.4333</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-56.4333,-46.8833,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A00001C">
+			<name>-48.7833</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -48.7833</div><div><b>Longitude</b>: -58.0833</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-48.7833</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-58.0833</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-58.0833,-48.7833,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A00001D">
+			<name>-48.7833</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -48.7833</div><div><b>Longitude</b>: -58.5833</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-48.7833</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-58.5833</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-58.5833,-48.7833,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A00001E">
+			<name>-50.1667</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -50.1667</div><div><b>Longitude</b>: -60.35</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-50.1667</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-60.35</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-60.35,-50.16669999999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A00001F">
+			<name>-51.8333</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -51.8333</div><div><b>Longitude</b>: -62.8167</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-51.8333</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-62.8167</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-62.8167,-51.8333,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000020">
+			<name>-54.2333</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -54.2333</div><div><b>Longitude</b>: -63.1167</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-54.2333</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-63.1167</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-63.1167,-54.2333,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000021">
+			<name>-55.95</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -55.95</div><div><b>Longitude</b>: -61.75</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-55.95</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-61.75</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-61.75,-55.95,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000022">
+			<name>-55.95</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -55.95</div><div><b>Longitude</b>: -63</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-55.95</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-63</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-62.99999999999999,-55.95,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000023">
+			<name>-53.0667</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -53.0667</div><div><b>Longitude</b>: -62.3833</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-53.0667</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-62.3833</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-62.38330000000001,-53.0667,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000024">
+			<name>-55.3667</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -55.3667</div><div><b>Longitude</b>: -63.5167</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-55.3667</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-63.5167</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-63.5167,-55.3667,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000025">
+			<name>-56.7</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -56.7</div><div><b>Longitude</b>: -61.5833</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-56.7</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-61.5833</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-61.58329999999999,-56.7,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000026">
+			<name>-57.65</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -57.65</div><div><b>Longitude</b>: -63.9667</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-57.65</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-63.9667</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-63.9667,-57.65,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000027">
+			<name>-59.6833</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -59.6833</div><div><b>Longitude</b>: -65.9</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-59.6833</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-65.9</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-65.90000000000001,-59.6833,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000028">
+			<name>-58.2667</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -58.2667</div><div><b>Longitude</b>: -68.5667</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-58.2667</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-68.5667</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-68.5667,-58.2667,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000029">
+			<name>-58.2</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -58.2</div><div><b>Longitude</b>: -76.75</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-58.2</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-76.75</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-76.75,-58.2,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A00002A">
+			<name>-56.9833</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -56.9833</div><div><b>Longitude</b>: -77.5167</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-56.9833</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-77.5167</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-77.5167,-56.9833,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A00002B">
+			<name>-56.4</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -56.4</div><div><b>Longitude</b>: -79.9167</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-56.4</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-79.9167</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-79.91670000000001,-56.40000000000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A00002C">
+			<name>-56.6</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -56.6</div><div><b>Longitude</b>: -81.7333</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-56.6</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-81.7333</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-81.7333,-56.6,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A00002D">
+			<name>-56.6</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -56.6</div><div><b>Longitude</b>: -80.5667</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-56.6</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-80.5667</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-80.5667,-56.6,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A00002E">
+			<name>-54.35</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -54.35</div><div><b>Longitude</b>: -80.9667</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-54.35</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-80.9667</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-80.9667,-54.35,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A00002F">
+			<name>-52.3333</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -52.3333</div><div><b>Longitude</b>: -79.9833</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-52.3333</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-79.9833</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-79.9833,-52.3333,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000030">
+			<name>-49.45</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -49.45</div><div><b>Longitude</b>: -80.8333</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-49.45</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-80.8333</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-80.83329999999999,-49.45,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000031">
+			<name>-43.0167</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -43.0167</div><div><b>Longitude</b>: -80.2</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-43.0167</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-80.2</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-80.2,-43.0167,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000032">
+			<name>-40.9167</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -40.9167</div><div><b>Longitude</b>: -79.6333</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-40.9167</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-79.6333</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-79.63330000000001,-40.9167,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000033">
+			<name>-39.3167</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -39.3167</div><div><b>Longitude</b>: -79.6333</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-39.3167</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-79.6333</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-79.63330000000001,-39.3167,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000034">
+			<name>-38.1667</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -38.1667</div><div><b>Longitude</b>: -79.6833</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-38.1667</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-79.6833</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-79.6833,-38.1667,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000035">
+			<name>-36.2167</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -36.2167</div><div><b>Longitude</b>: -79.4667</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-36.2167</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-79.4667</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-79.4667,-36.2167,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000036">
+			<name>-34.4667</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -34.4667</div><div><b>Longitude</b>: -79.1667</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-34.4667</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-79.1667</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-79.16670000000001,-34.4667,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000037">
+			<name>-51.6833</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -51.6833</div><div><b>Longitude</b>: -78.9167</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-51.6833</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-78.9167</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-78.91670000000001,-51.6833,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000038">
+			<name>-29.45</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -29.45</div><div><b>Longitude</b>: -78.85</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-29.45</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-78.85</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-78.84999999999999,-29.45,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000039">
+			<name>-21.1667</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -21.1667</div><div><b>Longitude</b>: -81.4333</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-21.1667</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-81.4333</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-81.4333,-21.1667,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A00003A">
+			<name>-19.4667</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -19.4667</div><div><b>Longitude</b>: -83.2667</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-19.4667</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-83.2667</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-83.2667,-19.4667,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A00003B">
+			<name>-17.8333</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -17.8333</div><div><b>Longitude</b>: -85.1167</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-17.8333</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-85.1167</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-85.11669999999999,-17.8333,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A00003C">
+			<name>-16.4167</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -16.4167</div><div><b>Longitude</b>: -87.1333</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-16.4167</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-87.1333</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-87.13330000000001,-16.4167,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A00003D">
+			<name>-11.7833</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -11.7833</div><div><b>Longitude</b>: -91.4667</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-11.7833</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-91.4667</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-91.4667,-11.7833,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A00003E">
+			<name>-9</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -9</div><div><b>Longitude</b>: -94.6333</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-9</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-94.6333</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-94.63329999999999,-9,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A00003F">
+			<name>-7.4667</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -7.4667</div><div><b>Longitude</b>: -93.1667</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-7.4667</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-93.1667</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-93.16670000000001,-7.4667,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000040">
+			<name>-2.35</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: -2.35</div><div><b>Longitude</b>: -103.7333</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">-2.35</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-103.7333</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-103.7333,-2.35,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000041">
+			<name>1</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: 1</div><div><b>Longitude</b>: -106.7333</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">1</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-106.7333</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-106.7333,1,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000042">
+			<name>2.4167</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: 2.4167</div><div><b>Longitude</b>: -110.25</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">2.4167</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-110.25</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-110.25,2.4167,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000043">
+			<name>8.95</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: 8.95</div><div><b>Longitude</b>: -118.2</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">8.95</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-118.2</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-118.2,8.949999999999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000044">
+			<name>11.3333</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: 11.3333</div><div><b>Longitude</b>: -120.0833</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">11.3333</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-120.0833</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-120.0833,11.3333,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000045">
+			<name>11.0333</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: 11.0333</div><div><b>Longitude</b>: -125.9333</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">11.0333</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-125.9333</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-125.9333,11.0333,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000046">
+			<name>11.4667</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: 11.4667</div><div><b>Longitude</b>: -126.9333</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">11.4667</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-126.9333</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-126.9333,11.4667,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000047">
+			<name>12.2</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: 12.2</div><div><b>Longitude</b>: -130</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">12.2</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-130</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-130,12.2,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000048">
+			<name>12.8</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: 12.8</div><div><b>Longitude</b>: -133.5833</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">12.8</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-133.5833</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-133.5833,12.8,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000049">
+			<name>14.2333</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: 14.2333</div><div><b>Longitude</b>: -139.95</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">14.2333</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-139.95</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-139.95,14.2333,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A00004A">
+			<name>16.4167</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: 16.4167</div><div><b>Longitude</b>: -146.4833</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">16.4167</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-146.4833</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-146.4833,16.4167,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A00004B">
+			<name>17.5333</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: 17.5333</div><div><b>Longitude</b>: -149.8667</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">17.5333</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-149.8667</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-149.8667,17.5333,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A00004C">
+			<name>19.3</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: 19.3</div><div><b>Longitude</b>: -153</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">19.3</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-153</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-153,19.3,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A00004D">
+			<name>19.7167</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: 19.7167</div><div><b>Longitude</b>: -155.0833</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">19.7167</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-155.0833</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-155.0833,19.7167,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A00004E">
+			<name>20.2167</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: 20.2167</div><div><b>Longitude</b>: -155.15</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">20.2167</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-155.15</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-155.15,20.2167,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A00004F">
+			<name>20.8667</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: 20.8667</div><div><b>Longitude</b>: -156.6667</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">20.8667</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-156.6667</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-156.6667,20.8667,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000050">
+			<name>28.4833</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: 28.4833</div><div><b>Longitude</b>: -159.85</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">28.4833</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-159.85</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-159.85,28.4833,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000051">
+			<name>39</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: 39</div><div><b>Longitude</b>: -156</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">39</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-156</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-156,39,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000052">
+			<name>42.2667</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: 42.2667</div><div><b>Longitude</b>: -154.5</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">42.2667</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-154.5</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-154.5,42.2667,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000053">
+			<name>43.3667</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: 43.3667</div><div><b>Longitude</b>: -155.0333</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">43.3667</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-155.0333</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-155.0333,43.3667,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000054">
+			<name>52.55</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: 52.55</div><div><b>Longitude</b>: -152.6667</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">52.55</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-152.6667</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-152.6667,52.55,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000055">
+			<name>53</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: 53</div><div><b>Longitude</b>: -153.6333</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">53</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-153.6333</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-153.6333,53,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000056">
+			<name>53.3333</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: 53.3333</div><div><b>Longitude</b>: -152.9167</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">53.3333</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-152.9167</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-152.9167,53.33329999999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000057">
+			<name>54.2333</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: 54.2333</div><div><b>Longitude</b>: -151.6333</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">54.2333</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-151.6333</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-151.6333,54.2333,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000058">
+			<name>53.8</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: 53.8</div><div><b>Longitude</b>: -150.3667</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">53.8</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-150.3667</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-150.3667,53.8,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000059">
+			<name>55.8833</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: 55.8833</div><div><b>Longitude</b>: -149.6167</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">55.8833</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-149.6167</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-149.6167,55.8833,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A00005A">
+			<name>55.5</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: 55.5</div><div><b>Longitude</b>: -148.3667</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">55.5</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-148.3667</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-148.3667,55.5,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A00005B">
+			<name>55.8833</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: 55.8833</div><div><b>Longitude</b>: -147</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">55.8833</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-147</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-147,55.8833,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A00005C">
+			<name>55.75</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: 55.75</div><div><b>Longitude</b>: -145</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">55.75</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-145</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-145,55.75,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A00005D">
+			<name>55.9333</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: 55.9333</div><div><b>Longitude</b>: -145.4333</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">55.9333</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-145.4333</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-145.4333,55.9333,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A00005E">
+			<name>56</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: 56</div><div><b>Longitude</b>: -144.2833</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">56</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-144.2833</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-144.2833,56,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A00005F">
+			<name>55.9333</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: 55.9333</div><div><b>Longitude</b>: -144.3333</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">55.9333</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-144.3333</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-144.3333,55.9333,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000060">
+			<name>55.2</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: 55.2</div><div><b>Longitude</b>: -144.2</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">55.2</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-144.2</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-144.2,55.2,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="84b6598_605B8BE47A000061">
+			<name>55.3333</name>
+			<description><![CDATA[<div><b>﻿Latitude</b>: 55.3333</div><div><b>Longitude</b>: -144.5</div>]]></description>
+			<styleUrl>#__managed_style_0B672229174395F2C2AC</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="str:77u/TGF0aXR1ZGU=">55.3333</SimpleData>
+					<SimpleData name="str:TG9uZ2l0dWRl">-144.5</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-144.5,55.3333,0</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+</Document>
+</kml>
